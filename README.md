@@ -39,6 +39,6 @@ React · TypeScript 기반 프론트엔드와 Python(FastAPI) · Node.js 백엔�
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kwonhyukil&show_icons=true&theme=transparent)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kwonhyukil&layout=compact&theme=transparent)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kwonhyukil&layout=compact&theme=transparent&hide=html,css)
 
 </div>
